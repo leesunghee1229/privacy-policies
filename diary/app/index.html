@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="diary는 글, 손글씨, 사진으로 하루를 기록하는 Android 일기장입니다. 일기 작성과 검색, 선택한 Google Drive 백업, 문의 방법을 안내합니다.">
+  <title>diary · 안드로이드 일기장</title>
+  <style>
+    :root { color-scheme: light; --ink: #302e2a; --rose: #854350; --line: #d9d1c8; }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: #fcfaf5; font: 1rem/1.75 system-ui, sans-serif; word-break: keep-all; overflow-wrap: anywhere; }
+    header, main, footer { width: min(52rem, calc(100% - 3rem)); margin-inline: auto; }
+    header, footer { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .5rem 1.5rem; padding: 1.3rem 0; }
+    header { border-bottom: 1px solid var(--line); }
+    .wordmark { font: italic bold 2.1rem Georgia, serif; color: var(--rose); }
+    a { color: var(--rose); text-underline-offset: .25em; }
+    a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+    .intro { padding: clamp(2.5rem, 8vw, 5rem) 0 2.7rem; }
+    h1 { margin: 0 0 1.2rem; font: 700 clamp(2.1rem, 6vw, 4rem)/1.24 Georgia, "AppleMyungjo", "Batang", serif; letter-spacing: -.05em; }
+    .intro p { max-width: 37rem; font-size: 1.14rem; }
+    p { margin: 0; }
+    .details { padding: 1.4rem clamp(1.1rem, 4vw, 2.4rem); background: #fffefb; border: 1px solid var(--line); border-left: .35rem solid #ba8287; }
+    section + section { border-top: 1px solid var(--line); }
+    .details section { padding: 1.3rem 0; }
+    h2 { margin: 0 0 .55rem; font-size: 1.25rem; }
+    .details p + p { margin-top: .65rem; }
+    footer { margin-top: 1rem; padding-bottom: 2rem; font-size: .94rem; }
+  </style>
+</head>
+<body>
+  <header><span class="wordmark" lang="en">diary</span><a href="https://leesunghee1229.github.io/privacy-policies/diary/">개인정보 처리방침</a></header>
+  <main>
+    <div class="intro">
+      <h1>하루를 담는 일기장</h1>
+      <p>diary는 글과 손글씨, 사진으로 하루를 기록하는 Android 앱입니다. 계정 가입 없이 기기에 일기를 쓰고, 달력에서 날짜를 고르거나 태그를 검색해 지난 기록을 다시 펼쳐 보세요.</p>
+    </div>
+    <div class="details">
+      <section>
+        <h2>글로 쓰고, 그림으로 남기기</h2>
+        <p>키보드로 적거나 손으로 그린 뒤 사진과 스티커를 더할 수 있습니다. 삭제한 일기는 휴지통에서 10일 동안 복원할 수 있습니다.</p>
+      </section>
+      <section>
+        <h2>내 Google Drive에 백업하기</h2>
+        <p>기기를 바꿀 때는 ‘구글 드라이브 백업’에서 Google 계정을 연결하고 ‘지금 백업’을 선택하세요. 앱은 내 Drive의 앱 전용 폴더에만 접근해 일기와 사진, 필기, 작성 중인 일기와 휴지통을 백업합니다.</p>
+        <p>자동 백업은 직접 켤 수 있습니다. ‘전체 복원’을 누르면 현재 기기의 일기장이 선택한 백업 시점의 내용으로 바뀝니다.</p>
+      </section>
+      <section>
+        <h2>어린이가 사용할 때</h2>
+        <p>Android 1.0(버전 코드 4)은 처음 입력한 만 나이를 기기에서 확인해 연령 구간만 저장합니다. 만 14세 미만은 기기에서 일기를 쓰며 Drive 백업은 이용할 수 없습니다. 음성 입력과 읽어주기는 기기 내에서 지원되는 경우에 사용할 수 있습니다.</p>
+      </section>
+    </div>
+  </main>
+  <footer><span>운영자 LeeSungHee</span><a href="mailto:webtoapp.kr@gmail.com">문의 · webtoapp.kr@gmail.com</a></footer>
+</body>
+</html>
